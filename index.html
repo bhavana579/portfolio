@@ -4,177 +4,625 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bhavana Gorripotu | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@300;400;500&family=Dancing+Script:wght@400&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+   <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
 </head>
 <body>
-    <div class="navbar">
-        <div class="name">Bhavana Gorripotu</div>
-        <div>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+   <nav class="navbar">
+
+    <a href="#home" class="name">
+        Bhavana Gorripotu
+    </a>
+
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
     </div>
 
-    <section id="home" class="hero">
-        <div class="hero-left">
-            <img src="pic.jpg" alt="Your Name">
+    <ul id="nav-links">
+
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#achievements">ACHIEVEMENTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+
+    </ul>
+
+</nav>
+    
+
+  <section id="home" class="hero">
+
+    <div class="hero-left">
+        <img src="pic.jpg" alt="Bhavana Gorripotu">
+    </div>
+
+    <div class="hero-right">
+
+        <h1>Bhavana Gorripotu</h1>
+
+        <h2> Aspiring Business Analyst</h2>
+
+        <p>
+            Transforming business requirements into clear,
+            development-ready solutions through functional
+            analysis, user stories, and stakeholder
+            collaboration.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="resume/ba_resume.pdf" class="primary-btn">
+                Download Resume
+            </a>
+            <a href="https://www.linkedin.com/in/bhavanag5/"
+   class="secondary-btn"
+   target="_blank">
+   LinkedIn
+</a>
+<a href="https://github.com/bhavana579"
+   class="secondary-btn"
+   target="_blank">
+   GitHub
+</a>
+
         </div>
-        <div class="hero-right">
-            <h1>BHAVANA GORRIPOTU</h1>
-            <p>Software Developer | AI/ML Enthusiast | Problem Solver</p>
+
+    </div>
+
+</section>
+      <!-- ================= CORE BUSINESS ANALYSIS SKILLS ================= -->
+
+<section class="snapshot">
+
+    <div class="section-header">
+
+        <h2 class="section-title">Core Business Analysis Skills</h2>
+
+        <p class="section-subtitle">
+            Key capabilities I bring to Business Analysis projects.
+        </p>
+
+    </div>
+
+    <div class="snapshot-grid">
+
+        <div class="snapshot-card">
+
+            <div class="snapshot-icon"></div>
+
+            <h3>Requirement Gathering</h3>
+
+            <p>
+                Gather, analyze and document business requirements by
+                collaborating with stakeholders and understanding business goals.
+            </p>
+
         </div>
-    </section>
+
+        <div class="snapshot-card">
+
+            <div class="snapshot-icon"></div>
+
+            <h3>Functional Analysis</h3>
+
+            <p>
+                Translate business needs into structured functional
+                specifications that guide the development team.
+            </p>
+
+        </div>
+
+        <div class="snapshot-card">
+
+            <div class="snapshot-icon"></div>
+
+            <h3>User Stories & UAT</h3>
+
+            <p>
+                Create user stories, define acceptance criteria and
+                validate delivered functionality through UAT.
+            </p>
+
+        </div>
+
+        <div class="snapshot-card">
+
+            <div class="snapshot-icon"></div>
+
+            <h3>Stakeholder Collaboration</h3>
+
+            <p>
+                Collaborate with business users, developers and QA teams
+                to deliver successful project outcomes.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= ABOUT ================= -->
+
+
 
     <section id="about" class="about">
         <h2>About Me</h2>
-        <p>I am Bhavana Gorripotu, an Information Technology student with a passion for technology and continuous learning. I possess strong programming skills and excel in problem-solving through innovative solutions and meticulous planning. My ability to gather information effectively drives project success, ensuring that I deliver high-quality results. Outside of my studies, I enjoy playing badminton, listening to music, and exploring a wide range of movies, which enriches my perspective and enhances my focus.</p>
-        <H3>HOBBIES AND INTERESTS</H3>
+        <p>I'm Bhavana Gorripotu, a B.Tech Information Technology graduate passionate about solving business problems through technology. I enjoy understanding complex challenges, thinking analytically, and transforming ideas into meaningful digital solutions. Driven by curiosity and continuous learning, I strive to create solutions that deliver real business value. Beyond work, I enjoy badminton, exploring business and technology trends, and constantly learning something new.</p>
+        <h3>HOBBIES AND INTERESTS</h3>
         <div class="hobby-container">
             <div class="hobby">
                 <img src="badminton.jpg" alt="Badminton">
                 <p>Badminton</p>
             </div>
             <div class="hobby">
-                <img src="music.jpeg" alt="music">
-                <p>Music</p>
+                <img src="continuous_learning.jpeg" alt="Continuous Learning">
+                <p>Continuous Learning</p>
             </div>
             <div class="hobby">
-                <img src="coding-on-a-computer.jpg" alt="coding">
-                <p>Coding</p>
+                <img src="business_tech.jpeg" alt="Business Technology">
+                <p>Business & Technology</p>
             </div>
         </div>        
     </section>
 
-    <div id="skills" class="skills-section">
-        <h2>Technical Skills & Interests</h2>
-        <div class="skills-container">
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="web.jpg" alt="Programming Languages" class="skill-icon">
-                        <h3>Programming Languages</h3>
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="projects">
+
+    <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">
+            A selection of projects demonstrating my ability to solve real-world
+            business problems through technology, analytics, and user-focused solutions.
+        </p>
+    </div>
+
+    <!-- ================= Project 1 ================= -->
+
+    <div class="project-card">
+
+        <div class="project-image">
+            <img src="shesync.jpg.png" alt="SheSync">
+        </div>
+
+        <div class="project-content">
+
+            <h3>SheSync</h3>
+
+            <h4>AI Powered Women's Healthcare Platform</h4>
+
+            <p>
+                Developed a healthcare platform focused on menstrual health,
+                PCOD, and gynecological wellness through symptom tracking,
+                personalized recommendations, and intelligent insights.
+                Integrated Firebase, NLP, analytics, and location services
+                to deliver a secure and scalable user experience.
+            </p>
+
+            <div class="tech-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>Firebase</span>
+                <span>NLP</span>
+                <span>Machine Learning</span>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://github.com/bhavana579/shesync" class="primary-btn">GitHub</a>
+                 <a href="shesync.pdf"
+       class="secondary-btn"
+       target="_blank">
+        Case Study
+    </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= Project 2 ================= -->
+
+    <div class="project-card reverse">
+
+        <div class="project-image">
+            <img src="omnifinance.png" alt="OmniFinance">
+        </div>
+
+        <div class="project-content">
+
+            <h3>OmniFinance</h3>
+
+            <h4>Financial Literacy Platform</h4>
+
+            <p>
+                Built an interactive financial learning platform featuring
+                dashboards, investment simulations, and stock forecasting.
+                Integrated machine learning models and Firebase authentication
+                to provide personalized financial insights and improve user engagement.
+            </p>
+
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Firebase</span>
+                <span>REST API</span>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://github.com/bhavana579/OmniFinance" class="primary-btn">GitHub</a>
+                 <a href="omnifinance.pdf"
+       class="secondary-btn"
+       target="_blank">
+        Case Study
+    </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= Project 3 ================= -->
+
+    <div class="project-card">
+
+        <div class="project-image">
+            <img src="rag.png" alt="RAG Project">
+        </div>
+
+        <div class="project-content">
+
+            <h3>AI Document Q&A System</h3>
+
+            <h4>LLM Powered Knowledge Retrieval</h4>
+
+            <p>
+                Built an LLM-powered Document Q&A system using
+                Retrieval-Augmented Generation (RAG) to deliver accurate,
+                source-grounded responses over private documents.
+                Implemented semantic search with ChromaDB and deployed
+                the solution using Docker for scalable, low-latency querying.
+            </p>
+
+            <div class="tech-stack">
+                <span>Python</span>
+                <span>LangChain</span>
+                <span>RAG</span>
+                <span>ChromaDB</span>
+                <span>Docker</span>
+                <span>LLM</span>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://github.com/bhavana579/Pyspark" class="primary-btn">GitHub</a>
+                <a href="rag.pdf" class="secondary-btn" target="_blank">Case Study</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="skills">
+
+    <div class="section-header">
+        <h2 class="section-title">Technical Skills</h2>
+
+        <p class="section-subtitle">
+            A blend of business analysis expertise, technical knowledge, and problem-solving abilities that enable me to deliver effective digital solutions.
+        </p>
+    </div>
+
+    <div class="skills-grid">
+
+        <!-- ================= Business Analysis ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+                    <img src="ba.jpg" alt="Business Analysis">
+                    <h3>Business Analysis</h3>
+                </div>
+
+                <div class="flip-card-back">
+
+                    <h3>Business Analysis</h3>
+
+                    <div class="skill-tags">
+                        <span>Requirement Gathering</span>
+                        <span>Requirement Analysis</span>
+                        <span>User Stories</span>
+                        <span>Acceptance Criteria</span>
+                        <span>UAT</span>
+                        <span>RTM</span>
+                        <span>Agile</span>
+                        <span>SDLC</span>
                     </div>
-                    <div class="card-back">
-                        <p>Proficient in Java, SQL, HTML, CSS, JavaScript. Solid understanding of object-oriented programming and web development basics.</p>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= Programming ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+                    <img src="coding-on-a-computer.jpg" alt="Programming">
+                    <h3>Programming</h3>
+                </div>
+
+                <div class="flip-card-back">
+
+                    <h3>Programming</h3>
+
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= Tools ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+                    <img src="tools.jpg" alt="Tools">
+                    <h3>Tools & Platforms</h3>
+                </div>
+
+                <div class="flip-card-back">
+
+                    <h3>Tools & Platforms</h3>
+
+                    <div class="skill-tags">
+                        <span>Azure DevOps</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Power BI</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= Databases ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="toll.jpg" alt="Domain Knowledge">
+                    <h3>Domain Knowledge</h3>
+                </div>
+                <div class="flip-card-back">
+                    <h3>Databases</h3>
+                    <div class="skill-tags">
+                        <span>Tolling Systems</span>
+                        <span>Payment Processing</span>
+                        <span>Customer Portals</span>
+                        <span>Mobile Applications</span>
+                        <span>IVR Systems</span>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="framework.jpeg" alt="Frameworks & Libraries" class="skill-icon">
-                        <h3>Frameworks & Libraries</h3>
-                    </div>
-                    <div class="card-back">
-                        <p>Experienced with React JS for building dynamic web applications and Bootstrap for responsive design.</p>
+
+        <!-- ================= AI ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <img src="ai.jpeg" alt="AI">
+                    <h3>AI & Technologies</h3>
+                </div>
+                <div class="flip-card-back">
+                    <h3>AI & Technologies</h3>
+                    <div class="skill-tags">
+                        <span>Machine Learning</span>
+                        <span>RAG</span>
+                        <span>NLP</span>
+                        <span>REST APIs</span>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="tools.jpg" alt="Tools & Platforms" class="skill-icon">
-                        <h3>Tools & Platforms</h3>
-                    </div>
-                    <div class="card-back">
-                        <p>Proficient in using Git, GitHub for version control, Firebase for cloud-based backend services, and Vercel for hosting.</p>
-                    </div>
+
+        <!-- ================= Soft Skills ================= -->
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+
+                <div class="flip-card-front">
+                    <img src="soft_skills.jpg" alt="Soft Skills">
+                    <h3>Soft Skills</h3>
                 </div>
-            </div>
-
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="database.jpeg" alt="Databases" class="skill-icon">
-                        <h3>Databases</h3>
-                    </div>
-                    <div class="card-back">
-                        <p>Hands-on experience with MySQL and Firebase for managing and storing data efficiently.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="ai.jpeg" alt="Areas of Expertise" class="skill-icon">
-                        <h3>Areas of Expertise</h3>
-                    </div>
-                    <div class="card-back">
-                        <p>Expert in software methodologies, machine learning, web development, data structures, and AI.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-container">
-                <div class="skill-card">
-                    <div class="card-front">
-                        <img src="Cloud-Computing.jpg" alt="Cloud Computing & Networking" class="skill-icon">
-                        <h3>Cloud Computing & Networking</h3>
-                    </div>
-                    <div class="card-back">
-                        <p>Knowledgeable in cloud computing platforms and computer networks, with experience in using tools like Azure and AWS.</p>
+                <div class="flip-card-back">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span>Communication</span>
+                        <span>Problem Solving</span>
+                        <span>Analytical Thinking</span>
+                        <span>Stakeholder Collaboration</span>
+                        <span>Teamwork</span>
+                        <span>Continuous Learning</span>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+</section>
 
-    <section id="projects" class="projects">
-        <h2>Projects</h2>
-        <div class="projects-container">
-            <div class="flip-container">
-                <div class="project-card">
-                    <div class="card-front">
-                        <h3>LifeOnTheEdge</h3>
-                        <p>A website dedicated to wildlife preservation. The platform leverages modern web technologies to educate and inspire users about endangered species and conservation efforts.</p>
-                        <p>Technologies used: HTML, CSS, JavaScript, React</p>
-                    </div>
-                    <div class="card-back" style="background-image: url('lifeonedge.jpeg.png');">
-                        <a href="https://github.com/bhavana579/LifeOnTheEdge" target="_blank">Visit Project</a>
-                    </div>
-                </div>
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements" class="achievements">
+
+    <h2 class="section-title">Achievements</h2>
+
+    <p class="section-subtitle">
+        Milestones that shaped my journey through innovation, learning, leadership, and excellence.
+    </p>
+
+    <div class="gallery">
+
+        <!-- IEEE -->
+        <a href="ieee.png" target="_blank" class="gallery-item">
+
+            <span class="badge">Research</span>
+
+            <img src="ieee.png"
+style="object-position:top;">
+
+            <div class="overlay">
+                <h3>IEEE Publication</h3>
+                <p>
+                    Published research paper on
+                    <strong>SheSync</strong>.
+                </p>
+                <span class="view-link">Click to View →</span>
             </div>
 
-            <div class="flip-container">
-                <div class="project-card">
-                    <div class="card-front">
-                        <h3>Omni Finance</h3>
-                        <p>A financial literacy platform designed to educate users on managing personal finances, featuring stock predictions powered by Machine Learning models.</p>
-                        <p>Technologies used: Java, Python, ML (Regression, Classification), Flask</p>
-                    </div>
-                    <div class="card-back" style="background-image: url('omni.jpg.jpeg');">
-                        <a href="https://github.com/bhavana579/OmniFinance" target="_blank">Visit Project</a>
-                    </div>
-                </div>
+        </a>
+
+        <!-- JEE -->
+
+        <a href="jee.jpeg" target="_blank" class="gallery-item">
+
+            <span class="badge">Academic</span>
+
+            <img src="jee.jpeg"
+style="object-position:center;">
+
+            <div class="overlay">
+                <h3>JEE Advanced</h3>
+                <p>
+                    AIR among the Top 3% of
+                    250,000+ candidates.
+                </p>
+                <span class="view-link">Click to View →</span>
             </div>
 
-            <div class="flip-container">
-                <div class="project-card">
-                    <div class="card-front">
-                        <h3>AI Chatbot - Sejal</h3>
-                        <p>An AI-powered virtual assistant designed to provide companionship and support through interactive conversations. Built using natural language processing (NLP) techniques.</p>
-                        <p>Technologies used: Python, NLP, TensorFlow</p>
-                    </div>
-                    <div class="card-back" style="background-image: url('path_to_image3.jpg');">
-                        <a href="#" class="disabled-link">Coming Soon</a>
-                    </div>
-                </div>
+        </a>
+
+        <!-- Verizon -->
+
+        <a href="verizon.pdf" target="_blank" class="gallery-item">
+
+            <span class="badge">Innovation</span>
+
+            <img src="verizon.png" alt="Verizon Techathon">
+
+            <div class="overlay">
+                <h3>Verizon Techathon</h3>
+                <p>
+                    Developed
+                    <strong>ProActive AI</strong>
+                    for Verizon Techathon.
+                </p>
+                <span class="view-link">Click to View →</span>
             </div>
-        </div>
-    </section>
+
+        </a>
+
+        <!-- Google -->
+
+        <a href="ggl.pdf" target="_blank" class="gallery-item">
+
+            <span class="badge">Global</span>
+
+            <img src="ggl.jpg"
+style="object-position:left center;">
+
+            <div class="overlay">
+                <h3>Google Solution Challenge</h3>
+                <p>
+                    Submitted
+                    <strong>LifeOnTheEdge</strong>
+                    aligned with
+                    <strong>SDG 3</strong>.
+                </p>
+                <span class="view-link">Click to View →</span>
+            </div>
+
+        </a>
+
+        <!-- McKinsey -->
+
+        <a href="mckinsey.pdf" target="_blank" class="gallery-item">
+
+            <span class="badge">Strategy</span>
+
+            <img src="mckinsey.png" alt="McKinsey Forward">
+
+            <div class="overlay">
+                <h3>McKinsey Forward</h3>
+                <p>
+                    Professional learning in strategy,
+                    leadership and critical thinking.
+                </p>
+                <span class="view-link">Click to View →</span>
+            </div>
+
+        </a>
+
+        <!-- Aspire -->
+
+        <a href="aspire.pdf" target="_blank" class="gallery-item">
+
+            <span class="badge">Leadership</span>
+
+            <img src="aspire (2).jpg" alt="Aspire Leaders Program">
+
+            <div class="overlay">
+                <h3>Aspire Leaders Program</h3>
+                <p>
+                    Harvard-supported global
+                    leadership development program.
+                </p>
+                <span class="view-link">Click to View →</span>
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
 
     <section id="contact" class="contact">
         <h2>Let's Connect</h2>
-        <p>Have an idea or a question? Drop me a message!</p>
+        <p> Have an opportunity, collaboration, or just want to connect?
+    I'd love to hear from you.</p>
         <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
             <input type="hidden" name="access_key" value="7a4c3ed4-3313-4d5a-9b11-0527c34606b2">
             <div class="input-group">
@@ -207,7 +655,7 @@
                     <span>GitHub</span>
                 </a>
 
-                <a href="https://www.linkedin.com/in/bhavana-g-n5305/" target="_blank" class="social-link">
+                <a href="https://www.linkedin.com/in/bhavanag5/" target="_blank" class="social-link">
                     <img src="icons8-linkedin-48.png" alt="LinkedIn" class="social-link">
                     <span>LinkedIn</span>
                 </a>
